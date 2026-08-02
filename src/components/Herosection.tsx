@@ -2,8 +2,10 @@ import React from "react";
 
 export default function Herosection() {
   return (
-    <div className="bg-amber-500 p-5 flex justify-center items-center text-4xl">
-      HeroSection
+    <div className=" text-center">
+      <h2 className="p-5 flex justify-center items-center text-4xl bg-amber-700 text-white">
+        Herosection
+      </h2>
     </div>
   );
 }
