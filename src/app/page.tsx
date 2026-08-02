@@ -1,5 +1,6 @@
 import Herosection from "@/components/Herosection";
 import AboutSection from "@/components/Aboutsection";
+import TestimonialsSection from "@/components/TestimonialsSection";
 import ServiceSection from "@/components/ServiceSection";
 import Ziadsection from "@/components/Ziadsection";
 import Contactsection from "@/components/Contactsection";
@@ -14,6 +15,7 @@ export default function page() {
       <ServiceSection />
       <Ziadsection />
       <AboutSection />
+      <TestimonialsSection />
       <Contactsection />
       <FeaturesSection />
       <FaqSection />
