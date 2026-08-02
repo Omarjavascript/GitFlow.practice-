@@ -4,6 +4,7 @@ import Testimonial from "@/components/Testimonial";
 import Contact from "@/components/Contact";
 import Pricingsection from "@/components/Pricingsection";
 import Blog from "@/components/Blog";
+import Ziadsection from "@/components/Ziadsection";
 
 export default function page() {
   return (
@@ -14,6 +15,7 @@ export default function page() {
       <Contact />
       <Pricingsection />
       <Blog />
+      <Ziadsection />
     </>
   );
 }
