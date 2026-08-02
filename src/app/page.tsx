@@ -1,9 +1,8 @@
-import React from 'react'
-
+import Herosection from "@/components/Herosection";
 export default function page() {
   return (
     <div>
-      home
+      <Herosection />
     </div>
-  )
+  );
 }
