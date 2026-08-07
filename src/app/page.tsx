@@ -8,6 +8,7 @@ import Contactsection from "@/components/Contactsection";
 import FeaturesSection from "@/components/FeaturesSection";
 import FaqSection from "@/components/FaqSection";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 export default function page() {
   return (
     <div>
@@ -21,6 +22,7 @@ export default function page() {
       <Contactsection />
       <FeaturesSection />
       <FaqSection />
+      <Footer/>
     </div>
   );
 }
